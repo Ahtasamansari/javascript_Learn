@@ -1,0 +1,55 @@
+/* #heading{
+     background-color: antiquewhite;
+     color: brown;
+
+}
+#para{
+     background-color: aqua;
+     color: #676554;
+     font-style: italic;
+     
+} */
+
+/* #div1{
+
+     height: 100px;
+     width: 100px;
+     background-color: aqua;
+     border: 1px solid black;
+
+}
+#div2{
+
+     height: 100px;
+     width: 100px;
+     background-color: aqua;
+     border: 1px solid black;
+
+}
+#div3{
+
+     height: 100px;
+     width: 100px;
+     background-color: aqua;
+     border: 1px solid black;
+
+} */
+
+
+/* .content{
+     color: red;
+
+}
+.newclass{
+     background-color: green;
+} */
+
+.light{
+     background-color: white;
+     color: black;
+
+}
+.dark{
+     background-color: black;
+     color: white;
+}

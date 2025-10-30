@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>LocalStorage</title>
+</head>
+<body>
+     <h3>Local Storage</h3>
+     <input  id="username-input"   type="text" value="" placeholder="Enter the name">
+    <button id="clickbtn">click me</button>
+
+
+  <script> 
+     let username=document.getElementById('username-input')
+     let clickbtn=document.getElementById('clckbtn')
+     clickbtn.addEventListener('click',()=>{
+          console.log(username);
+          
+         const value =username.value
+         localStorage.setItem('name',value)
+
+     })
+  </script>
+
+</body>
+</html>
+
+
+// what is diffrance bitween local storage and session storage 
+local storage and session storage both are same data store client side maximum 5 mb store data 
+
+ 1  session storage will be store data when open the tab and remove data close the tab
+ 2  local storage data will be persist when close the browser tab to the dellete manualy data from local storage 
+ 
